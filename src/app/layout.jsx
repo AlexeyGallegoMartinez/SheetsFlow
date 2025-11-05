@@ -5,11 +5,44 @@ import '@/styles/tailwind.css'
 
 export const metadata = {
   title: {
-    template: '%s - TaxPal',
-    default: 'TaxPal - Accounting made simple for small businesses',
+    template: '%s - SheetsFlow',
+    default: 'SheetsFlow | Simple Workforce Management for Modern Teams',
   },
   description:
-    'Most bookkeeping software is accurate, but hard to use. We make the opposite trade-off, and hope you don’t get audited.',
+    'SheetsFlow helps teams manage timesheets, expenses, approvals, and time off—all in one place. Streamline your workflow, save hours each week, and keep your business running smoothly.',
+  keywords: [
+    'timesheets software',
+    'expense tracking app',
+    'employee management',
+    'approval workflows',
+    'time off tracking',
+    'workforce management',
+    'business productivity tool',
+  ],
+  openGraph: {
+    title: 'SheetsFlow | Simplify Timesheets, Expenses, and Approvals',
+    description:
+      'SheetsFlow makes employee management effortless with an all-in-one platform for timesheets, expense tracking, and approvals.',
+    url: 'https://sheetsflow.com',
+    siteName: 'SheetsFlow',
+    images: [
+      {
+        url: 'https://sheetsflow.com/og-image.png',
+        width: 1200,
+        height: 630,
+        alt: 'SheetsFlow Dashboard',
+      },
+    ],
+    locale: 'en_US',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'SheetsFlow | Streamline Your Team’s Workflow',
+    description:
+      'Simplify timesheets, expenses, and approvals with SheetsFlow — the modern workforce management tool for growing teams.',
+    images: ['https://sheetsflow.com/og-image.png'],
+  },
 }
 
 const inter = Inter({

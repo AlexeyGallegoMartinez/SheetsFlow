@@ -24,11 +24,12 @@ export function CallToAction() {
             Get started today
           </h2>
           <p className="mt-4 text-lg tracking-tight text-white">
-            It’s time to take control of your books. Buy our software so you can
-            feel like you’re doing something productive.
+            Take control of your operations with a unified system for
+            timesheets, expenses, and approvals. Save time, reduce errors, and
+            keep everyone aligned.
           </p>
-          <Button href="/register" color="white" className="mt-10">
-            Get 6 months free
+          <Button href="/contact" color="white" className="mt-10">
+            Get started today
           </Button>
         </div>
       </Container>

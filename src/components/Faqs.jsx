@@ -82,8 +82,9 @@ export function Faqs() {
             Frequently asked questions
           </h2>
           <p className="mt-4 text-lg tracking-tight text-slate-700">
-            If you can’t find what you’re looking for, email our support team
-            and if you’re lucky someone will get back to you.
+            If you can’t find what you’re looking for, our support team is here
+            to help. Send us an email and we’ll get back to you as soon as
+            possible.
           </p>
         </div>
         <ul
