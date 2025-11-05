@@ -53,7 +53,7 @@ export default function ContactForm() {
         <div className="px-6 lg:px-8">
           <div className="w-full">
             <h2 className="text-4xl font-semibold tracking-tight text-pretty text-blue-500 sm:text-5xl">
-              Let's work together
+              Let&apos;s work together
             </h2>
             {/* <p className="mt-2 text-lg/8 text-gray-600">
               If you have an application you'd like to talk to us about
@@ -218,5 +218,3 @@ export default function ContactForm() {
     </div>
   )
 }
-
-// 50Corporate#Encore
